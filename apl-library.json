@@ -1,20 +1,20 @@
 {
-  "name": "asn1tools",
-  "package": "asn1tools",
-  "version": "1.0.0",
-  "title": "مكتبة asn1tools — مكتبة asn1tools للغة APL للغة APL",
-  "description": "مكتبة asn1tools للغة APL. كلمات عربية للغة APL تلف حزمة asn1tools.",
-  "entry": "asn1tools_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "asn1tools"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "asn1tools"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-asn1tools"
+ "name": "asn1tools",
+ "package": "asn1tools",
+ "version": "1.0.0",
+ "title": "مكتبة asn1tools للغة APL",
+ "description": "مكتبة asn1tools للغة APL. كلمات عربية للغة APL تلف حزمة asn1tools.",
+ "entry": "asn1tools_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "asn1tools"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "asn1tools"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-asn1tools"
 }
