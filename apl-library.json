@@ -3,7 +3,7 @@
  "package": "asn1tools",
  "version": "1.0.0",
  "title": "مكتبة asn1tools للغة APL",
- "description": "مكتبة asn1tools للغة APL. كلمات عربية للغة APL تلف حزمة asn1tools.",
+ "description": "تحليل ASN.1 وترميزه وفكّه بأسماء عربية، مع محلل أوامر للطرفية.",
  "entry": "asn1tools_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
